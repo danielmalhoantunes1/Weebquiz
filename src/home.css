@@ -1,0 +1,175 @@
+
+/* General configuration */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #202020;
+}
+
+/* Main page */
+
+.home-page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 25px 5%;
+}
+
+/* AnimeQuiz title */
+
+.logo {
+    font-size: 96px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    line-height: 1.1;
+
+    color: #ffffff;
+
+    text-shadow:
+        -5px 0px 0px #ff00dc,
+         5px 0px 0px #00eaff;
+}
+
+/* Rules section */
+
+.rules-section {
+    width: 100%;
+    margin-top: 65px;
+}
+
+/* Rules heading */
+
+.section-title {
+    font-size: 34px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    color: #ffffff;
+
+    text-shadow:
+        -3px 0px 0px #ff00dc,
+         3px 0px 0px #00eaff;
+
+    margin-bottom: 27px;
+}
+
+/* Rules list */
+
+.rules-list {
+    padding-left: 5px;
+
+    color: #ffffff;
+
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    list-style-position: outside;
+}
+
+.rules-list li {
+    padding-left: 0;
+}
+
+/* Good luck message */
+
+.good-luck {
+    margin-top: 85px;
+
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: 4px;
+
+    color: #ffffff;
+
+    text-shadow:
+        -4px 0px 0px #ff00dc,
+         4px 0px 0px #00eaff;
+}
+
+/* Start game button */
+
+#startGame {
+    width: 303px;
+    height: 83px;
+
+    margin-top: 88px;
+
+    border: none;
+    border-radius: 40px;
+
+    background: linear-gradient(
+        105deg,
+        #55d9e3 0%,
+        #0750ad 100%
+    );
+
+    color: white;
+
+    font-size: 38px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+#startGame:hover {
+    filter: brightness(1.08);
+    transform: scale(1.03);
+}
+
+#startGame:active {
+    transform: scale(0.98);
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    .home-page {
+        padding: 30px 25px;
+    }
+
+    .logo {
+        font-size: clamp(40px, 11vw, 65px);
+        letter-spacing: 2px;
+    }
+
+    .rules-section {
+        margin-top: 55px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .rules-list {
+        font-size: 19px;
+    }
+
+    .good-luck {
+        font-size: clamp(28px, 7vw, 42px);
+        letter-spacing: 2px;
+        margin-top: 65px;
+        text-align: center;
+    }
+
+    #startGame {
+        width: 260px;
+        height: 70px;
+        font-size: 30px;
+        margin-top: 65px;
+    }
+}

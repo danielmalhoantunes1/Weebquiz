@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AnimeQuiz - Rules</title>
+
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <main class="home-page">
+
+        <!-- Application title -->
+        <h1 class="logo">ANIMEQUIZ</h1>
+
+        <!-- Game rules -->
+        <section class="rules-section">
+
+            <h2 class="section-title">RULES:</h2>
+
+            <ul class="rules-list">
+                <li>The game has 15 Multi-Choice Questions;</li>
+
+                <li>After 3 questions, the difficulty will increase;</li>
+
+                <li>After answering the 15 questions, you will be graded based on your performance.</li>
+            </ul>
+
+        </section>
+
+        <!-- Good luck message -->
+        <h2 class="good-luck">GOOD LUCK !!!</h2>
+
+        <!-- Start game button -->
+        <button id="startGame">Start Game</button>
+
+    </main>
+
+    <script>
+        document.getElementById("startGame").addEventListener("click", () => {
+
+            console.log("Starting AnimeQuiz...");
+
+            // Next page will be the quiz
+            // window.location.href = "quiz.html";
+
+        });
+    </script>
+
+</body>
+
+</html>
