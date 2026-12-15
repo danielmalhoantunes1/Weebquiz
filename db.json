@@ -1,0 +1,299 @@
+[
+  {
+    "id": 1,
+    "question": "Who is the main protagonist of Attack on Titan?",
+    "options": [
+      "Eren Yeager",
+      "Mikasa Ackerman",
+      "Armin Arlert"
+    ],
+    "correct_answer": "Eren Yeager",
+    "difficulty": 1,
+    "image": "1.webp"
+  },
+  {
+    "id": 2,
+    "question": "Who is the main protagonist of My Hero Academia?",
+    "options": [
+      "Izuku Midoriya",
+      "Katsuki Bakugo",
+      "Shoto Todoroki"
+    ],
+    "correct_answer": "Izuku Midoriya",
+    "difficulty": 1,
+    "image": "2.webp"
+  },
+  {
+    "id": 3,
+    "question": "What is Naruto Uzumaki's favorite food?",
+    "options": [
+      "Ramen",
+      "Sushi",
+      "Onigiri"
+    ],
+    "correct_answer": "Ramen",
+    "difficulty": 1,
+    "image": "3.webp"
+  },
+  {
+    "id": 4,
+    "question": "What is the name of the telepathic adopted daughter in Spy x Family?",
+    "options": [
+      "Anya Forger",
+      "Yor Forger",
+      "Becky Blackbell"
+    ],
+    "correct_answer": "Anya Forger",
+    "difficulty": 1,
+    "image": "4.webp"
+  },
+  {
+    "id": 5,
+    "question": "Who is this character?",
+    "options": [
+      "Naruto Uzumaki",
+      "Monkey D. Luffy",
+      "Son Goku"
+    ],
+    "correct_answer": "Son Goku",
+    "difficulty": 1,
+    "image": "5.webp"
+  },
+  {
+    "id": 6,
+    "question": "What pirate crew does Luffy belong to?",
+    "options": [
+      "Beast Pirates",
+      "Straw Hat Pirates",
+      "Blackbeard Pirates"
+    ],
+    "correct_answer": "Straw Hat Pirates",
+    "difficulty": 1,
+    "image": "6.webp"
+  },
+  {
+    "id": 7,
+    "question": "What is the name of the character's swords in Bleach?",
+    "options": [
+      "Zanpakutō",
+      "Shikai",
+      "Bankai"
+    ],
+    "correct_answer": "Zanpakutō",
+    "difficulty": 1,
+    "image": "7.webp"
+  },
+  {
+    "id": 8,
+    "question": "Who is this character?",
+    "options": [
+      "John Kaisen",
+      "Yuji Itadori",
+      "Satoru Gojo"
+    ],
+    "correct_answer": "Satoru Gojo",
+    "difficulty": 1,
+    "image": "8.webp"
+  },
+  {
+    "id": 9,
+    "question": "What decil is Power?",
+    "options": [
+      "Chainsaw Devil",
+      "Blood Devil",
+      "Violence Devil"
+    ],
+    "correct_answer": "Blood Devil",
+    "difficulty": 1,
+    "image": "9.webp"
+  },
+  {
+    "id": 10,
+    "question": "What is the name of the giant white dog of the Forger family in Spy x Family?",
+    "options": [
+      "Bond",
+      "Max",
+      "Pochita"
+    ],
+    "correct_answer": "Bond",
+    "difficulty": 2,
+    "image": "10.webp"
+  },
+  {
+    "id": 11,
+    "question": "What is the name of the life-energy-based power system used in Hunter x Hunter?",
+    "options": [
+      "Nen",
+      "Chakra",
+      "Reiatsu"
+    ],
+    "correct_answer": "Nen",
+    "difficulty": 2,
+    "image": "11.webp"
+  },
+  {
+    "id": 12,
+    "question": "Which is the military branch that explores outside the walls in Attack on Titan?",
+    "options": [
+      "Survey Corps",
+      "Military Police",
+      "Garrison"
+    ],
+    "correct_answer": "Survey Corps",
+    "difficulty": 2,
+    "image": "12.webp"
+  },
+  {
+    "id": 13,
+    "question": "Who taught Naruto Uzumaki the Rasengan?",
+    "options": [
+      "Jiraiya",
+      "Kakashi Hatake",
+      "Minato Namikaze"
+    ],
+    "correct_answer": "Jiraiya",
+    "difficulty": 2,
+    "image": "13.webp"
+  },
+  {
+    "id": 14,
+    "question": "What is the alchemist title given to Roy Mustang?",
+    "options": [
+      "Flame Alchemist",
+      "Iron-Blood Alchemist",
+      "Heat Alchemist"
+    ],
+    "correct_answer": "Flame Alchemist",
+    "difficulty": 2,
+    "image": "14.webp"
+  },
+  {
+    "id": 15,
+    "question": "How many parts does Jojo's Bizarre Adventure have in total?",
+    "options": [
+      "7 parts",
+      "8 parts",
+      "9 parts"
+    ],
+    "correct_answer": "9 parts",
+    "difficulty": 2,
+    "image": "15.webp"
+  },
+  {
+    "id": 109,
+    "question": "What is the name of the gang of thieves led by Chrollo Lucilfer in Hunter x Hunter?",
+    "options": [
+      "Phantom Troupe",
+      "Zoldyck Family",
+      "Zodiacs"
+    ],
+    "correct_answer": "Phantom Troupe",
+    "difficulty": 3,
+    "anime": "Hunter x Hunter",
+    "category": "Organizations"
+  },
+  {
+    "id": 111,
+    "question": "Who is Monkey D. Luffy's biological father in One Piece?",
+    "options": [
+      "Monkey D. Dragon",
+      "Monkey D. Garp",
+      "Gol D. Roger"
+    ],
+    "correct_answer": "Monkey D. Dragon",
+    "difficulty": 3,
+    "anime": "One Piece",
+    "category": "Clans & Families"
+  },
+  {
+    "id": 116,
+    "question": "What is the name of Kisame Hoshigaki's sentient shark-skin sword in Naruto?",
+    "options": [
+      "Samehada",
+      "Kubikiribocho",
+      "Hiramekarei"
+    ],
+    "correct_answer": "Samehada",
+    "difficulty": 3,
+    "anime": "Naruto",
+    "category": "Items"
+  },
+  {
+    "id": 119,
+    "question": "Which of Upper Rank Three demon kills Kyojuro Rengoku in Demon Slayer?",
+    "options": [
+      "Akaza",
+      "Doma",
+      "Gyutaro"
+    ],
+    "correct_answer": "Akaza",
+    "difficulty": 3,
+    "anime": "Demon Slayer",
+    "category": "Characters"
+  },
+  {
+    "id": 121,
+    "question": "Who is the true identity of the Armored Titan in Attack on Titan?",
+    "options": [
+      "Reiner Braun",
+      "Bertolt Hoover",
+      "Porco Galliard"
+    ],
+    "correct_answer": "Reiner Braun",
+    "difficulty": 3,
+    "anime": "Attack on Titan",
+    "category": "Characters"
+  },
+  {
+    "id": 148,
+    "question": "In Vinland Saga, who killed Thorfinn's father, Thors?",
+    "options": [
+      "Askeladd",
+      "Thorkell",
+      "Floki"
+    ],
+    "correct_answer": "Askeladd",
+    "difficulty": 3,
+    "anime": "Vinland Saga",
+    "category": "Plot"
+  },
+  {
+    "id": 169,
+    "question": "What alias did Historia Reiss use before reclaiming her royal identity in Attack on Titan?",
+    "options": [
+      "Krista Lenz",
+      "Frieda Reiss",
+      "Carla Yeager"
+    ],
+    "correct_answer": "Krista Lenz",
+    "difficulty": 4,
+    "anime": "Attack on Titan",
+    "category": "Characters"
+  },
+  {
+    "id": 193,
+    "question": "In Vinland Saga (and in real life), who is the Danish king whom Canute eventually succeeds?",
+    "options": [
+      "King Sweyn",
+      "King Harald",
+      "King Olaf"
+    ],
+    "correct_answer": "King Sweyn",
+    "difficulty": 4,
+    "anime": "Vinland Saga",
+    "category": "Characters"
+  },
+  {
+    "id": 218,
+    "question": "In Naruto, who was the original founder and leader of the Akatsuki before Nagato took over as Pain?",
+    "options": [
+      "Yahiko",
+      "Konan",
+      "Hanzo"
+    ],
+    "correct_answer": "Yahiko",
+    "difficulty": 5,
+    "anime": "Naruto Shippuden",
+    "category": "Characters"
+  }
+]
