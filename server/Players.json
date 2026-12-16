@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "username": "Rodrigo",
+    "password": "password",
+    "game_questions": [],
+    "current_question": 0,
+    "current_score": 0
+  },
+  {
+    "id": 2,
+    "username": "Daniel",
+    "password": "password",
+    "game_questions": [],
+    "current_question": 0,
+    "current_score": 0
+  },
+  {
+    "id": 3,
+    "username": "AnimeLoreMaster123",
+    "password": "iLoveRentaGirlfriend",
+    "game_questions": [],
+    "current_question": 0,
+    "current_score": 0
+  }
+]
