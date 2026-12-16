@@ -9,7 +9,7 @@
     ],
     "correct_answer": "Eren Yeager",
     "difficulty": 1,
-    "image": "1.webp"
+    "image": "media/1.webp"
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
     ],
     "correct_answer": "Izuku Midoriya",
     "difficulty": 1,
-    "image": "2.webp"
+    "image": "media/2.webp"
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
     ],
     "correct_answer": "Ramen",
     "difficulty": 1,
-    "image": "3.webp"
+    "image": "media/3.webp"
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
     ],
     "correct_answer": "Anya Forger",
     "difficulty": 1,
-    "image": "4.webp"
+    "image": "media/4.webp"
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
     ],
     "correct_answer": "Son Goku",
     "difficulty": 1,
-    "image": "5.webp"
+    "image": "media/5.webp"
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
     ],
     "correct_answer": "Straw Hat Pirates",
     "difficulty": 1,
-    "image": "6.webp"
+    "image": "media/6.webp"
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
     ],
     "correct_answer": "Zanpakutō",
     "difficulty": 1,
-    "image": "7.webp"
+    "image": "media/7.webp"
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
     ],
     "correct_answer": "Satoru Gojo",
     "difficulty": 1,
-    "image": "8.webp"
+    "image": "media/8.webp"
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
     ],
     "correct_answer": "Blood Devil",
     "difficulty": 1,
-    "image": "9.webp"
+    "image": "media/9.webp"
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
     ],
     "correct_answer": "Bond",
     "difficulty": 2,
-    "image": "10.webp"
+    "image": "media/10.webp"
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
     ],
     "correct_answer": "Nen",
     "difficulty": 2,
-    "image": "11.webp"
+    "image": "media/11.webp"
   },
   {
     "id": 12,
@@ -141,7 +141,7 @@
     ],
     "correct_answer": "Survey Corps",
     "difficulty": 2,
-    "image": "12.webp"
+    "image": "media/12.webp"
   },
   {
     "id": 13,
@@ -153,7 +153,7 @@
     ],
     "correct_answer": "Jiraiya",
     "difficulty": 2,
-    "image": "13.webp"
+    "image": "media/13.webp"
   },
   {
     "id": 14,
@@ -165,7 +165,7 @@
     ],
     "correct_answer": "Flame Alchemist",
     "difficulty": 2,
-    "image": "14.webp"
+    "image": "media/14.webp"
   },
   {
     "id": 15,
@@ -177,7 +177,7 @@
     ],
     "correct_answer": "9 parts",
     "difficulty": 2,
-    "image": "15.webp"
+    "image": "media/15.webp"
   },
   {
     "id": 16,
@@ -189,7 +189,7 @@
     ],
     "correct_answer": "Kessoku Band",
     "difficulty": 2,
-    "image": "16.webp"
+    "image": "media/16.webp"
   },
   {
     "id": 17,
@@ -201,7 +201,7 @@
     ],
     "correct_answer": "Incubator",
     "difficulty": 2,
-    "image": "17.webp"
+    "image": "media/17.webp"
   },
   {
     "id": 18,
@@ -213,7 +213,7 @@
     ],
     "correct_answer": "EVA-01",
     "difficulty": 2,
-    "image": "18.webp"
+    "image": "media/18.webp"
   },
   {
     "id": 19,
@@ -225,7 +225,7 @@
     ],
     "correct_answer": "Phantom Troupe",
     "difficulty": 3,
-    "image": "19.webp"
+    "image": "media/19.webp"
   },
   {
     "id": 20,
@@ -237,19 +237,19 @@
     ],
     "correct_answer": "Monkey D. Dragon",
     "difficulty": 3,
-    "image": "20.webp"
+    "image": "media/20.webp"
   },
   {
     "id": 21,
-    "question": "What is the name of Kisame Hoshigaki's sentient shark-skin sword in Naruto?",
+    "question": "In Berserk, what is the name of the mercenary band led by Griffith before the Eclipse?",
     "options": [
-      "Samehada",
-      "Kubikiribocho",
-      "Hiramekarei"
+      "Band of the Hawk",
+      "Black Swordsmen",
+      "Holy Iron Chain Knights"
     ],
-    "correct_answer": "Samehada",
+    "correct_answer": "Band of the Hawk",
     "difficulty": 3,
-    "image": "21.webp"
+    "image": "media/21.webp"
   },
   {
     "id": 22,
@@ -261,7 +261,7 @@
     ],
     "correct_answer": "Akaza",
     "difficulty": 3,
-    "image": "22.webp"
+    "image": "media/22.webp"
   },
   {
     "id": 23,
@@ -273,7 +273,7 @@
     ],
     "correct_answer": "Reiner Braun",
     "difficulty": 3,
-    "image": "23.webp"
+    "image": "media/23.webp"
   },
   {
     "id": 24,
@@ -285,7 +285,7 @@
     ],
     "correct_answer": "Askeladd",
     "difficulty": 3,
-    "image": "24.webp"
+    "image": "media/24.webp"
   },
   {
     "id": 25,
@@ -297,7 +297,7 @@
     ],
     "correct_answer": "Raditz",
     "difficulty": 3,
-    "image": "25.webp"
+    "image": "media/25.webp"
   },
   {
     "id": 26,
@@ -309,7 +309,7 @@
     ],
     "correct_answer": "Turbo Granny",
     "difficulty": 3,
-    "image": "26.webp"
+    "image": "media/26.webp"
   },
   {
     "id": 27,
@@ -321,7 +321,7 @@
     ],
     "correct_answer": "OneRepublic",
     "difficulty": 3,
-    "image": "27.webp"
+    "image": "media/27.webp"
   },
   {
     "id": 28,
@@ -333,7 +333,7 @@
     ],
     "correct_answer": "Krista Lenz",
     "difficulty": 4,
-    "image": "28.webp"
+    "image": "media/28.webp"
   },
   {
     "id": 29,
@@ -345,7 +345,7 @@
     ],
     "correct_answer": "King Sweyn",
     "difficulty": 4,
-    "image": "29.webp"
+    "image": "media/29.webp"
   },
   {
     "id": 30,
@@ -357,11 +357,11 @@
     ],
     "correct_answer": "Miyuki Shirogane",
     "difficulty": 4,
-    "image": "30.webp"
+    "image": "media/30.webp"
   },
   {
     "id": 31,
-    "question": "In Monster, what is the real name of the titular antagonist?",
+    "question": "In Monster, what is the real birthname of the titular antagonist?",
     "options": [
       "Johan Liebert",
       "Michael Reichmann",
@@ -369,7 +369,7 @@
     ],
     "correct_answer": "It is unknown",
     "difficulty": 4,
-    "image": "31.webp"
+    "image": "media/31.webp"
   },
   {
     "id": 32,
@@ -381,7 +381,7 @@
     ],
     "correct_answer": "The Allmighty",
     "difficulty": 4,
-    "image": "32.webp"
+    "image": "media/32.webp"
   },
   {
     "id": 33,
@@ -393,7 +393,7 @@
     ],
     "correct_answer": "Yorozuya",
     "difficulty": 4,
-    "image": "33.webp"
+    "image": "media/33.webp"
   },
   {
     "id": 34,
@@ -405,7 +405,7 @@
     ],
     "correct_answer": "Inverted Spear of Heaven",
     "difficulty": 4,
-    "image": "34.webp"
+    "image": "media/34.webp"
   },
   {
     "id": 35,
@@ -417,7 +417,7 @@
     ],
     "correct_answer": "Suzuha Amane",
     "difficulty": 4,
-    "image": "35.webp"
+    "image": "media/35.webp"
   },
   {
     "id": 36,
@@ -429,7 +429,7 @@
     ],
     "correct_answer": "Ramiel",
     "difficulty": 4,
-    "image": "36.webp"
+    "image": "media/36.webp"
   },
   {
     "id": 37,
@@ -441,7 +441,7 @@
     ],
     "correct_answer": "Walpurgisnacht",
     "difficulty": 5,
-    "image": "37.webp"
+    "image": "media/37.webp"
   },
   {
     "id": 38,
@@ -453,7 +453,7 @@
     ],
     "correct_answer": "Lordgenome",
     "difficulty": 5,
-    "image": "38.webp"
+    "image": "media/38.webp"
   },
   {
     "id": 39,
@@ -465,7 +465,7 @@
     ],
     "correct_answer": "Never",
     "difficulty": 5,
-    "image": "39.webp"
+    "image": "media/39.webp"
   },
   {
     "id": 40,
@@ -477,7 +477,7 @@
     ],
     "correct_answer": "No. 4",
     "difficulty": 5,
-    "image": "40.webp"
+    "image": "media/40.webp"
   },
   {
     "id": 41,
@@ -489,7 +489,7 @@
     ],
     "correct_answer": "Zoltraak",
     "difficulty": 5,
-    "image": "41.webp"
+    "image": "media/41.webp"
   },
   {
     "id": 42,
@@ -501,7 +501,7 @@
     ],
     "correct_answer": "Buddha",
     "difficulty": 5,
-    "image": "42.webp"
+    "image": "media/42.webp"
   },
   {
     "id": 43,
@@ -513,7 +513,7 @@
     ],
     "correct_answer": "Dragon",
     "difficulty": 5,
-    "image": "43.webp"
+    "image": "media/43.webp"
   },
   {
     "id": 44,
@@ -525,7 +525,7 @@
     ],
     "correct_answer": "23 wins, 0 draws and 3 defeats",
     "difficulty": 5,
-    "image": "44.webp"
+    "image": "media/44.webp"
   },
   {
     "id": 45,
@@ -537,6 +537,6 @@
     ],
     "correct_answer": "Donald Trump (Tranp)",
     "difficulty": 5,
-    "image": "45.webp"
+    "image": "media/45.webp"
   }
 ]
