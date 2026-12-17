@@ -24,6 +24,7 @@ function createWindow() {
     mainWindow.loadFile(
         path.join(__dirname, 'src', 'index.html')
     );
+    //CONSEGUIR VER A CONSOLA NO ELECTRON mainWindow.webContents.openDevTools();
 }
 
 // Create application window
