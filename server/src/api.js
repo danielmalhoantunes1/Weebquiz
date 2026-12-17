@@ -4,38 +4,12 @@ function createAPI(db) {
     const players = db.collection("Players");
     const highscores = db.collection("Highscores");
 
-    // QUESTIONS
-
     async function getAllQuestions() {
         return await questions.find({}).toArray();
     }
 
     async function getQuestionById(id) {
         return await questions.findOne({ id: Number(id) });
-    }
-
-    async function getQuestionsByDifficulty(difficulty) {
-        return await questions.find({
-            difficulty: Number(difficulty)
-        }).toArray();
-    }
-
-    // PLAYERS
-
-    async function getAllPlayers() {
-        return await players.find({}).toArray();
-    }
-
-    async function getPlayerById(id) {
-        return await players.findOne({
-            id: Number(id)
-        });
-    }
-
-    async function getPlayerByUsername(username) {
-        return await players.findOne({
-            username: username
-        });
     }
 
     async function createPlayer(username, password) {
@@ -77,26 +51,10 @@ function createAPI(db) {
         });
     }
 
-    async function deletePlayer(id) {
-        const result = await players.deleteOne({
-            id: Number(id)
-        });
-
-        return result.deletedCount > 0;
-    }
-
-    // HIGHSCORES
-
     async function getAllHighscores() {
         return await highscores.find({})
             .sort({ highscore: -1 })
             .toArray();
-    }
-
-    async function getHighscoreById(id) {
-        return await highscores.findOne({
-            id: Number(id)
-        });
     }
 
     async function getHighscoreByPlayer(userId) {
@@ -153,34 +111,20 @@ function createAPI(db) {
         return await getHighscoreByPlayer(player.id);
     }
 
-    async function deleteHighscore(userId) {
-        const result = await highscores.deleteOne({
-            user_id: Number(userId)
-        });
-
-        return result.deletedCount > 0;
-    }
 
     return {
         // Questions
         getAllQuestions,
         getQuestionById,
-        getQuestionsByDifficulty,
 
         // Players
-        getAllPlayers,
-        getPlayerById,
-        getPlayerByUsername,
         createPlayer,
         login,
-        deletePlayer,
 
         // Highscores
         getAllHighscores,
-        getHighscoreById,
         getHighscoreByPlayer,
-        saveHighscore,
-        deleteHighscore
+        saveHighscore
     };
 }
 

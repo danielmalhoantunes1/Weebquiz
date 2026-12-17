@@ -23,40 +23,49 @@ async function startServer() {
                     }))
                     return
                 }
-
+                
                 // Get all questions
                 if (request.method === "GET" && request.url === "/api/questions") {
-                    const questions = await db
-                        .collection("Questions")
-                        .find({})
-                        .toArray()
+                    const questions = await API.getAllQuestions
 
                     response.writeHead(200)
                     response.end(JSON.stringify(questions))
                     return
                 }
 
-                // Get all players
-                if (request.method === "GET" && request.url === "/api/players") {
-                    const players = await db
-                        .collection("Players")
-                        .find({})
-                        .toArray()
+                // Get questions by Id
+                if (request.method === "GET" && request.url === "/api/questions/${id}") {
+                    const question = await API.getQuestionById(id)
 
                     response.writeHead(200)
-                    response.end(JSON.stringify(players))
+                    response.end(JSON.stringify(question))
                     return
                 }
 
-                // Get all highscores
-                if (request.method === "GET" && request.url === "/api/highscores") {
-                    const highscores = await db
-                        .collection("Highscores")
-                        .find({})
-                        .toArray()
+                //Create a new player
+                if (request.method === "POST" && request.url === "/api/create_player") {
+                    let data = ''
+                    request.on('data', chunk => {
+                        data += chunk.toString()
+                    })
+                    request.on('end', async () => {
+                        const json = JSON.parse(data)
+                        const result = await API.createPlayer(json.username, json.password)
 
-                    response.writeHead(200)
-                    response.end(JSON.stringify(highscores))
+                        if (result === null) {
+                            response.writeHead(200)
+                            response.end(JSON.stringify({
+                                status: "Invalid Credentials",
+                            }))
+                            
+                            return
+                        }
+                    
+                        response.writeHead(200)
+                        response.end(JSON.stringify({
+                            status: "OK"
+                        }))
+                    })
                     return
                 }
 
@@ -85,6 +94,51 @@ async function startServer() {
                         response.end(JSON.stringify({
                             status: "OK",
                             token
+                        }))
+                    })
+                    return
+                }
+
+                // Get all highscores
+                if (request.method === "GET" && request.url === "/api/highscores") {
+                    const highscores = await API.getAllHighscores()
+
+                    response.writeHead(200)
+                    response.end(JSON.stringify(highscores))
+                    return
+                }
+
+                //Get highscore by Player
+                if (request.method === "GET" && request.url === "/api/highscores/${userId}") {
+                    const highscores = await API.getHighscoreByPlayer(userId)
+
+                    response.writeHead(200)
+                    response.end(JSON.stringify(highscores))
+                    return
+                }
+
+                //Create a new highscore
+                if (request.method === "POST" && request.url === "/api/create_highscore") {
+                    let data = ''
+                    request.on('data', chunk => {
+                        data += chunk.toString()
+                    })
+                    request.on('end', async () => {
+                        const json = JSON.parse(data)
+                        const result = await API.saveHighscore(json.userId, json.score)
+
+                        if (result === null) {
+                            response.writeHead(200)
+                            response.end(JSON.stringify({
+                                status: "Invalid Credentials",
+                            }))
+                            
+                            return
+                        }
+                    
+                        response.writeHead(200)
+                        response.end(JSON.stringify({
+                            status: "OK"
                         }))
                     })
                     return
