@@ -10,7 +10,7 @@ async function connectToDatabase() {
 
     console.log("Connected to MongoDB!");
 
-    return client.db("weebquiz");
+    return client.db("Quiz");
 }
 
 module.exports = {

@@ -184,4 +184,6 @@ function createAPI(db) {
     };
 }
 
-module.exports = createAPI;
+module.exports = {
+    createAPI
+}

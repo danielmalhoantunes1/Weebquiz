@@ -9,11 +9,14 @@
     <title>AnimeQuiz - Login</title>
 
     <link rel="stylesheet" href="styles.css">
+    <script src="js/api.js"></script>
+    <script src="js/login.js"></script>
+    <script src="js/index.js"></script>
 </head>
 
 <body>
 
-    <main class="login-page">
+    <main class="login-page hidden">
 
         <!-- Application title -->
         <h1 class="logo">ANIMEQUIZ</h1>
@@ -57,38 +60,42 @@
 
             </form>
 
+            <div id="loginError">
+
+            </div>
+
         </section>
 
     </main>
 
-    <!-- Login navigation -->
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
+    <main class="home-page hidden">
 
-            const loginForm = document.getElementById("loginForm");
+        <!-- Application title -->
+        <h1 class="logo">ANIMEQUIZ</h1>
 
-            loginForm.addEventListener("submit", (event) => {
+        <!-- Game rules -->
+        <section class="rules-section">
 
-                event.preventDefault();
+            <h2 class="section-title">RULES:</h2>
 
-                const username = document.getElementById("username").value.trim();
-                const password = document.getElementById("password").value;
+            <ul class="rules-list">
+                <li>The game has 15 Multi-Choice Questions;</li>
 
-                // Check if fields are filled
-                if (username === "" || password === "") {
-                    return;
-                }
+                <li>After 3 questions, the difficulty will increase;</li>
 
-                console.log("Login successful!");
+                <li>After answering the 15 questions, you will be graded based on your performance.</li>
+            </ul>
 
-                // Navigate to Home page
-                window.location.href = "./home.html";
+        </section>
 
-            });
+        <!-- Good luck message -->
+        <h2 class="good-luck">GOOD LUCK !!!</h2>
 
-        });
-    </script>
+        <!-- Start game button -->
+        <button id="startGame">Start Game</button>
 
+    </main>
+    
 </body>
 
 </html>
