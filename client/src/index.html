@@ -11,17 +11,20 @@
     <link rel="stylesheet" href="styles.css">
     <script src="js/api.js"></script>
     <script src="js/login.js"></script>
+    <script src="js/register.js" defer></script>
     <script src="js/index.js"></script>
+    <script src="js/home.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/results.js"></script>
+    <script src="js/highscores.js"></script>
 </head>
 
 <body>
 
     <main class="login-page hidden">
 
-        <!-- Application title -->
         <h1 class="logo">ANIMEQUIZ</h1>
 
-        <!-- Login card -->
         <section class="login-card">
 
             <h2>
@@ -29,7 +32,6 @@
                 your progress!
             </h2>
 
-            <!-- Login form -->
             <form id="loginForm">
 
                 <div class="form-group">
@@ -58,6 +60,7 @@
 
                 <button type="submit">Login</button>
 
+                <button id="goToRegister">Create Account</button>   
             </form>
 
             <div id="loginError">
@@ -68,12 +71,46 @@
 
     </main>
 
-    <main class="home-page hidden">
+    <main class="register-page hidden">
 
-        <!-- Application title -->
         <h1 class="logo">ANIMEQUIZ</h1>
 
-        <!-- Game rules -->
+        <section class="login-card">
+            <h2>Create an Account</h2>
+
+            <form id="registerForm">
+
+                <div class="form-group">
+                    <label for="registerUsername">Username:</label>
+                    <input type="text" id="registerUsername" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPassword">Password:</label>
+                    <input type="password" id="registerPassword" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password:</label>
+                    <input type="password" id="confirmPassword" required>
+                </div>
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <div id="registerError"></div>
+
+            <button id="backToLogin">Back to Login</button>
+
+        </section>
+
+    </main>
+
+    <main class="home-page hidden">
+
+        <h1 class="logo">ANIMEQUIZ</h1>
+
         <section class="rules-section">
 
             <h2 class="section-title">RULES:</h2>
@@ -88,14 +125,119 @@
 
         </section>
 
-        <!-- Good luck message -->
         <h2 class="good-luck">GOOD LUCK !!!</h2>
 
-        <!-- Start game button -->
         <button id="startGame">Start Game</button>
+        
+        <button id="viewHighscores">Highscores</button>
 
     </main>
     
+
+    <main class="game-page hidden">
+
+        <header class="game-header">
+
+            <h2 id="questionNumber">QUESTION 1:</h2>
+
+            <h1 class="logo">ANIMEQUIZ</h1>
+
+            <button id="restartGame" class="restart-button">
+                Restart Game
+            </button>
+
+        </header>
+
+        <section class="game-content">
+
+            <div class="question-box">
+                <h2 id="questionText">Question Text</h2>
+            </div>
+
+            <div class="question-image-container">
+                <img
+                    id="questionImage"
+                    alt="Question character"
+                >
+            </div>
+
+            <div class="answer-options">
+
+                <button class="answer-button" data-option="0">
+                    Option 1
+                </button>
+
+                <button class="answer-button" data-option="1">
+                    Option 2
+                </button>
+
+                <button class="answer-button" data-option="2">
+                    Option 3
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RESULTS PAGE -->
+    <main id="resultsPage" class="results-page hidden">
+
+        <!-- Application title -->
+        <h1 class="logo">ANIMEQUIZ</h1>
+
+        <!-- Game over title -->
+        <h2 class="game-over-title">
+            GAME<br>
+            OVER
+        </h2>
+
+        <!-- Final score -->
+        <p class="correct-answers">
+            Correct Answers: <span id="correctAnswers">9</span>
+        </p>
+
+        <!-- Final rank -->
+        <h2 class="final-rank-title">Final Rank:</h2>
+
+        <div class="final-rank">
+            <span id="finalRank">B</span>
+        </div>
+
+        <!-- Restart game button -->
+        <button id="restartResults" class="restart-results-button">
+            Restart Game
+        </button>
+
+    </main>
+
+    <!-- HIGHSCORES PAGE -->
+    <main id="highscoresPage" class="highscores-page hidden">
+
+        <h1 class="logo">ANIMEQUIZ</h1>
+
+        <h2 class="highscores-title">WEEBQUIZ LEADERBOARD</h2>
+
+        <section class="highscores-container">
+
+            <div class="highscores-header">
+                <span>PLAYER</span>
+                <span>HIGHSCORE</span>
+            </div>
+
+            <div id="highscoresList" class="highscores-list">
+            </div>
+
+        </section>
+
+        <button id="backToHome" class="back-home-button">
+            Back to Home
+        </button>
+
+    </main>
+
 </body>
 
 </html>

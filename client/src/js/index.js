@@ -2,8 +2,20 @@ pages = {
     login: {
         class: "login-page"
     },
+    register: {
+        class: "register-page"
+    },
     home: {
         class: "home-page"
+    },
+    game: {
+        class: "game-page"
+    },
+    results: {
+        class: "results-page"
+    },
+    highscores: {
+        class: "highscores-page"
     }
 }
 

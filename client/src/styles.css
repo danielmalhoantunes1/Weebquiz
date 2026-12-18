@@ -17,7 +17,7 @@ body {
 
 /* Main page */
 
-.login-page {
+.login-page, .register-page {
     width: 100%;
     min-height: 100vh;
 
@@ -47,9 +47,10 @@ body {
 
 /* Login card */
 
-.login-card {
+.login-card, .register-card {
     width: 552px;
-    height: 545px;
+    min-height: 650px;
+    height: auto;
 
     background: #d9d9d9;
 
@@ -60,7 +61,7 @@ body {
 
 /* Introduction text */
 
-.login-card h2 {
+.login-card h2, .register-card h2 {
     width: 100%;
 
     font-size: 25px;
@@ -74,7 +75,7 @@ body {
 
 /* Login form */
 
-#loginForm {
+#loginForm, #registerForm {
     width: 350px;
 }
 
@@ -112,7 +113,7 @@ body {
 
 /* Login button */
 
-#loginForm button {
+#loginForm button, #registerForm button, #backToLogin {
     display: block;
 
     width: 303px;
@@ -131,7 +132,7 @@ body {
 
     color: white;
 
-    font-size: 38px;
+    font-size: 30px;
     font-weight: 800;
 
     cursor: pointer;
@@ -139,7 +140,7 @@ body {
     transition: filter 0.2s ease;
 }
 
-#loginForm button:hover {
+#loginForm button:hover, #registerForm button:hover, #backToLogin:hover {
     filter: brightness(1.08);
 }
 
@@ -215,7 +216,7 @@ body {
 
 /* Start game button */
 
-#startGame {
+#startGame, #viewHighscores {
     width: 303px;
     height: 83px;
 
@@ -240,12 +241,12 @@ body {
     transition: filter 0.2s ease, transform 0.2s ease;
 }
 
-#startGame:hover {
+#startGame:hover, #viewHighscores:hover {
     filter: brightness(1.08);
     transform: scale(1.03);
 }
 
-#startGame:active {
+#startGame:active, #viewHighscores:active {
     transform: scale(0.98);
 }
 
@@ -253,7 +254,7 @@ body {
 
 @media (max-width: 650px) {
 
-    .login-page {
+    .login-page, .register-page {
         padding: 30px 15px;
     }
 
@@ -263,20 +264,20 @@ body {
         margin-bottom: 35px;
     }
 
-    .login-card {
+    .login-card, .register-card {
         width: 100%;
         max-width: 552px;
         height: auto;
-        min-height: 500px;
+        min-height: 650px;
 
         padding: 45px 30px;
     }
 
-    #loginForm {
+    #loginForm, #registerForm {
         width: 100%;
     }
 
-    .login-card h2 {
+    .login-card h2, .register-card h2 {
         font-size: 22px;
         margin-bottom: 60px;
     }
@@ -285,8 +286,496 @@ body {
         font-size: 21px;
     }
 
-    #loginForm button {
+    #loginForm button, #registerForm button, #backToLogin {
         max-width: 90%;
         margin-top: 55px;
+    }
+}
+
+
+/* =========================
+   GAME PAGE
+========================= */
+
+.game-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 15px 2.2%;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        110deg,
+        #9748f5,
+        #d66a9d,
+        #ff873f
+    );
+
+    color: white;
+}
+
+
+/* HEADER */
+
+.game-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+}
+
+.game-header h2 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: monospace;
+    text-shadow:
+        3px 3px #00e5e5,
+        -3px -3px #ff00dc;
+}
+
+.game-header .logo {
+    margin: 0;
+    text-align: center;
+    font-size: 34px;
+}
+
+.restart-button {
+    justify-self: end;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 30px;
+
+    background: #ff2929;
+    color: white;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* GAME CONTENT */
+
+.game-content {
+    width: 80%;
+    margin: 12px auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* QUESTION */
+
+.question-box {
+    width: 100%;
+    min-height: 133px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    border-radius: 38px;
+
+    background: linear-gradient(
+        110deg,
+        #50d5d9,
+        #0756b5
+    );
+
+    text-align: center;
+}
+
+.question-box h2 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+
+/* QUESTION IMAGE */
+
+.question-image-container {
+    height: 365px;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 15px 0 25px;
+}
+
+.question-image-container img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+/* ANSWER OPTIONS */
+
+.answer-options {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5%;
+}
+
+.answer-button {
+    min-height: 103px;
+    padding: 15px;
+
+    border: none;
+    border-radius: 38px;
+
+    background: black;
+    color: white;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.answer-button:hover {
+    background: #303030;
+    transform: translateY(-3px);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .game-content {
+        width: 95%;
+    }
+
+    .game-header h2 {
+        font-size: 20px;
+    }
+
+    .game-header .logo {
+        font-size: 25px;
+    }
+
+    .restart-button {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    .question-box h2 {
+        font-size: 28px;
+    }
+
+    .answer-options {
+        gap: 12px;
+    }
+
+    .answer-button {
+        font-size: 18px;
+        min-height: 85px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .game-header {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .game-header .logo {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .game-header h2 {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .restart-button {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .answer-options {
+        grid-template-columns: 1fr;
+    }
+
+    .answer-button {
+        min-height: 65px;
+    }
+
+}
+
+
+/* =========================
+   RESULTS PAGE
+========================= */
+
+.results-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: linear-gradient(
+        110deg,
+        #9748f5,
+        #d66a9d,
+        #ff873f
+    );
+
+    color: white;
+    text-align: center;
+}
+
+
+/* APPLICATION TITLE */
+
+.results-page .logo {
+    margin: 0 0 20px;
+    font-size: 34px;
+}
+
+
+/* GAME OVER */
+
+.game-over-title {
+    margin: 0;
+
+    font-size: 88px;
+    line-height: 0.95;
+    font-weight: 900;
+    letter-spacing: 3px;
+
+    color: white;
+
+    text-shadow:
+        5px 5px #ff00dc,
+        -5px -5px #00e5e5;
+}
+
+
+/* CORRECT ANSWERS */
+
+.correct-answers {
+    margin: 35px 0 0;
+
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+/* FINAL RANK */
+
+.final-rank-title {
+    margin: 38px 0 0;
+
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.final-rank {
+    margin-top: 20px;
+
+    height: 190px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.final-rank span {
+    font-size: 160px;
+    line-height: 1;
+    font-weight: 900;
+    font-style: italic;
+
+    color: #ff4b00;
+
+    transform: rotate(-8deg);
+}
+
+
+/* RESTART BUTTON */
+
+.restart-results-button {
+    margin-top: 20px;
+
+    padding: 17px 32px;
+
+    border: none;
+    border-radius: 35px;
+
+    background: #ff2929;
+    color: white;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.restart-results-button:hover {
+    background: #e51f1f;
+    transform: translateY(-3px);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .results-page .logo {
+        font-size: 27px;
+    }
+
+    .game-over-title {
+        font-size: 65px;
+    }
+
+    .correct-answers {
+        font-size: 20px;
+    }
+
+    .final-rank-title {
+        font-size: 30px;
+    }
+
+    .final-rank span {
+        font-size: 125px;
+    }
+
+    .restart-results-button {
+        font-size: 20px;
+    }
+
+}
+
+/* HIGHSCORES PAGE */
+
+.highscores-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: linear-gradient(110deg, #9748f5, #d66a9d, #ff873f);
+    color: white;
+    text-align: center;
+}
+
+.highscores-page .logo {
+    margin: 0 0 20px;
+    font-size: 34px;
+}
+
+.highscores-title {
+    margin: 15px 0 30px;
+    font-size: 50px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-shadow: 5px 5px #ff00dc, -5px -5px #00e5e5;
+}
+
+.highscores-container {
+    width: 55%;
+    max-width: 650px;
+    overflow: hidden;
+    border-radius: 25px;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.highscores-header,
+.highscore-entry {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    padding: 18px 25px;
+}
+
+.highscores-header {
+    background: #0756b5;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.highscore-entry {
+    min-height: 55px;
+    font-size: 22px;
+    font-weight: bold;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.highscores-header span:first-child,
+.highscore-entry span:first-child {
+    text-align: left;
+}
+
+.highscores-header span:last-child,
+.highscore-entry span:last-child {
+    text-align: right;
+}
+
+.highscore-entry:last-child {
+    border-bottom: none;
+}
+
+.highscore-entry:first-child {
+    color: #ffd700;
+}
+
+.back-home-button {
+    margin-top: 35px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 35px;
+    background: #ff2929;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.back-home-button:hover {
+    background: #e51f1f;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .highscores-title {
+        font-size: 32px;
+    }
+
+    .highscores-container {
+        width: 90%;
+    }
+
+    .highscores-header,
+    .highscore-entry {
+        grid-template-columns: 2fr 1fr;
+        padding: 15px 15px;
+        font-size: 16px;
     }
 }
