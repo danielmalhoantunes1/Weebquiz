@@ -38,6 +38,13 @@ async function createPlayer(username, password) {
     });
 }
 
+async function setPlayerQuestions(token, gameQuestions) {
+    return await apiRequest("/player_questions", {
+        method: "POST",
+        body: JSON.stringify({ token, gameQuestions })
+    });
+}
+
 async function login(username, password) {
     return await apiRequest("/login", {
         method: "POST",

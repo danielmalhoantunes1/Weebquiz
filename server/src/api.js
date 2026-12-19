@@ -18,7 +18,7 @@ function createAPI(db) {
         });
 
         if (existing) {
-            throw new Error("Username already exists");
+            return null;
         }
 
         const lastPlayer = await players.find({})
@@ -42,6 +42,20 @@ function createAPI(db) {
         return await players.findOne({
             id: newPlayer.id
         });
+    }
+
+    async function setPlayerQuestions(username, gameQuestions) {
+        const existing = await players.findOne({
+            username: username
+        });
+
+        if (!existing) {
+            return null;
+        }
+
+        const update = await players.insertOneupdateOne({ username: username }, { $set: { gameQuestions: gameQuestions} });
+
+        return gameQuestions[0];
     }
 
     async function login(username, password) {
@@ -74,7 +88,7 @@ function createAPI(db) {
 
         const newScore = Number(score);
 
-        if (!Number.isFinite(newScore) || newScore < 0) {
+        if (newScore > 15 || newScore < 0) {
             throw new Error("Invalid highscore");
         }
 
@@ -119,6 +133,7 @@ function createAPI(db) {
 
         // Players
         createPlayer,
+        setPlayerQuestions,
         login,
 
         // Highscores

@@ -42,7 +42,7 @@ async function startServer() {
                     return
                 }
 
-                //Create a new player
+                // Create a new player
                 if (request.method === "POST" && request.url === "/api/create_player") {
                     let data = ''
                     request.on('data', chunk => {
@@ -68,6 +68,42 @@ async function startServer() {
                     })
                     return
                 }
+
+                // Update the Player's game questions
+                if (request.method === "POST" && request.url === "/api/player_questions") {
+                    let data = ''
+                    request.on('data', chunk => {
+                        data += chunk.toString()
+                    })
+                    request.on('end', async () => {
+                        const json = JSON.parse(data)
+
+                        console.log(json)
+
+                        username = verifyToken(json.token)
+                        console.log(username)
+
+
+                        const result = await API.setPlayerQuestions(username, json.gameQuestions)
+
+                        if (result === null) {
+                            response.writeHead(200)
+                            response.end(JSON.stringify({
+                                status: "Something went wrong",
+                            }))
+                            
+                            return
+                        }
+                    
+                        response.writeHead(200)
+                        response.end(JSON.stringify({
+                            status: "OK",
+                            firstQuestion: result
+                        }))
+                    })
+                    return
+                }
+
 
                 //Login Request
                 if (request.method === "POST" && request.url === "/api/login") {

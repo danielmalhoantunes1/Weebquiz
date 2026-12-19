@@ -56,7 +56,7 @@ body {
 
     border-radius: 50px;
     border-style: solid;
-    border-color: aqua;
+    border-color: #7fff00;
 
     padding: 50px 102px 35px;
 }
@@ -130,12 +130,12 @@ body {
     
     border-radius: 50px;
     border-style: solid;
-    border-color: #00ff80;
+    border-color: #ff8000;
 
     background: linear-gradient(
         105deg,
         black 0%,
-        #0080ff 100%
+        #00ff80 100%
     );
 
     color: white;
@@ -150,6 +150,21 @@ body {
 
 #loginForm button:hover, #registerForm button:hover, #backToLogin:hover {
     filter: brightness(1.08);
+}
+
+#loginError, #registerError{
+    margin-top: 25px;
+
+    width: 100%;
+
+    color: red;
+
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 35px;
+
+    text-align: center;
+
 }
 
 /* Main page */
@@ -175,7 +190,7 @@ body {
 
     border-radius: 50px;
     border-style: solid;
-    border-color: aqua;
+    border-color: #7fff00;
 }
 
 /* Rules heading */
@@ -237,16 +252,16 @@ body {
     width: 303px;
     height: 83px;
 
-    margin-top: 88px;
+    margin-top: 44px;
 
     border-radius: 50px;
     border-style: solid;
-    border-color: #00ff80;
+    border-color: #ff8000;
 
     background: linear-gradient(
         105deg,
         black 0%,
-        #0080ff 100%
+        #00ff80 100%
     );
 
     color: white;
@@ -321,13 +336,6 @@ body {
     padding: 15px 2.2%;
     box-sizing: border-box;
 
-    background: linear-gradient(
-        110deg,
-        #9748f5,
-        #d66a9d,
-        #ff873f
-    );
-
     color: white;
 }
 
@@ -348,8 +356,8 @@ body {
     font-weight: bold;
     font-family: monospace;
     text-shadow:
-        3px 3px #00e5e5,
-        -3px -3px #ff00dc;
+        1px 1px #00e5e5,
+        -1px -1px #ff00dc;
 }
 
 .game-header .logo {
@@ -364,7 +372,16 @@ body {
     border: none;
     border-radius: 30px;
 
-    background: #ff2929;
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #ff8000;
+
+    background: linear-gradient(
+        105deg,
+        black 0%,
+        #ff0100 100%
+    );
+
     color: white;
 
     font-size: 23px;
@@ -400,11 +417,11 @@ body {
 
     border-radius: 38px;
 
-    background: linear-gradient(
-        110deg,
-        #50d5d9,
-        #0756b5
-    );
+    background: black;
+
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #00ffff;
 
     text-align: center;
 }
@@ -450,8 +467,9 @@ body {
     min-height: 103px;
     padding: 15px;
 
-    border: none;
-    border-radius: 38px;
+    border-radius: 50px;
+    border-style: solid;
+    border-color: white;
 
     background: black;
     color: white;
@@ -550,13 +568,6 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-
-    background: linear-gradient(
-        110deg,
-        #9748f5,
-        #d66a9d,
-        #ff873f
-    );
 
     color: white;
     text-align: center;
@@ -768,12 +779,12 @@ body {
 
     border-radius: 50px;
     border-style: solid;
-    border-color: #00ff80;
+    border-color: #ff8000;
 
     background: linear-gradient(
         105deg,
         black 0%,
-        #0080ff 100%
+        #00ff80 100%
     );
 
     font-size: 23px;

@@ -21,12 +21,6 @@ document.addEventListener("DOMContentLoaded", () => {
         const password = document.getElementById("registerPassword").value;
         const confirmPassword = document.getElementById("confirmPassword").value;
 
-        // Check if fields are filled
-        if (username === "" || password === "" || confirmPassword === "") {
-            registerError.textContent = "Please fill in all fields.";
-            return;
-        }
-
         // Check if passwords match
         if (password !== confirmPassword) {
             registerError.textContent = "Passwords do not match.";
@@ -34,11 +28,11 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         try {
-
             const response = await createPlayer(username, password);
 
             if (response.status !== "OK") {
-                registerError.textContent = response.status;
+                registerError.textContent = "A Player with that username already exists";
+                console.log("Yay")
                 return;
             }
 
