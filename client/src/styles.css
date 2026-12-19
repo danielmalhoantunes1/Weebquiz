@@ -12,7 +12,7 @@
 body {
     min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
-    background: #202020;
+    background-image: linear-gradient(to right, black,  #8000ff, black);
 }
 
 /* Main page */
@@ -52,9 +52,11 @@ body {
     min-height: 650px;
     height: auto;
 
-    background: #d9d9d9;
+    background: black;
 
-    border-radius: 35px;
+    border-radius: 50px;
+    border-style: solid;
+    border-color: aqua;
 
     padding: 50px 102px 35px;
 }
@@ -64,13 +66,15 @@ body {
 .login-card h2, .register-card h2 {
     width: 100%;
 
-    font-size: 25px;
+    color: white;
+
+    font-size: 30px;
     font-weight: 800;
     line-height: 35px;
 
     text-align: center;
 
-    margin-bottom: 70px;
+    margin-bottom: 50px;
 }
 
 /* Login form */
@@ -91,6 +95,8 @@ body {
 .form-group label {
     font-size: 25px;
     font-weight: 800;
+
+    color: white;
 
     margin-bottom: 3px;
 }
@@ -119,15 +125,17 @@ body {
     width: 303px;
     height: 83px;
 
-    margin: 70px auto 0;
+    margin: 40px auto 0;
 
-    border: none;
-    border-radius: 40px;
+    
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #00ff80;
 
     background: linear-gradient(
         105deg,
-        #55d9e3 0%,
-        #0750ad 100%
+        black 0%,
+        #0080ff 100%
     );
 
     color: white;
@@ -162,11 +170,18 @@ body {
 .rules-section {
     width: 100%;
     margin-top: 65px;
+
+    background: black;
+
+    border-radius: 50px;
+    border-style: solid;
+    border-color: aqua;
 }
 
 /* Rules heading */
 
 .section-title {
+    padding-left: 50px;
     font-size: 34px;
     font-weight: 900;
     letter-spacing: 2px;
@@ -177,21 +192,23 @@ body {
         -3px 0px 0px #ff00dc,
          3px 0px 0px #00eaff;
 
-    margin-bottom: 27px;
+    margin-bottom: 10px;
 }
 
 /* Rules list */
 
 .rules-list {
-    padding-left: 5px;
+    padding-left: 50px;
 
     color: #ffffff;
 
-    font-size: 28px;
+    font-size: 25px;
     font-weight: 800;
     line-height: 1.4;
 
     list-style-position: outside;
+
+    margin-bottom: 10px;
 }
 
 .rules-list li {
@@ -222,13 +239,14 @@ body {
 
     margin-top: 88px;
 
-    border: none;
-    border-radius: 40px;
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #00ff80;
 
     background: linear-gradient(
         105deg,
-        #55d9e3 0%,
-        #0750ad 100%
+        black 0%,
+        #0080ff 100%
     );
 
     color: white;
@@ -680,7 +698,6 @@ body {
     flex-direction: column;
     align-items: center;
 
-    background: linear-gradient(110deg, #9748f5, #d66a9d, #ff873f);
     color: white;
     text-align: center;
 }
@@ -715,7 +732,7 @@ body {
 }
 
 .highscores-header {
-    background: #0756b5;
+    background: linear-gradient(to right, red, blue);
     font-size: 22px;
     font-weight: bold;
 }
@@ -748,11 +765,21 @@ body {
 .back-home-button {
     margin-top: 35px;
     padding: 15px 35px;
-    border: none;
-    border-radius: 35px;
-    background: #ff2929;
-    color: white;
+
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #00ff80;
+
+    background: linear-gradient(
+        105deg,
+        black 0%,
+        #0080ff 100%
+    );
+
     font-size: 23px;
+
+    color: white;
+
     font-weight: bold;
     cursor: pointer;
     transition: background 0.2s, transform 0.2s;
