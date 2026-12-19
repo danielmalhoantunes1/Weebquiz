@@ -13,10 +13,8 @@ function createToken(data) {
 }
 
 function verifyToken(token) {
-    const {data_base64, data_signature} = token.split(".")
 
-    console.log(data_signature)
-    console.log(data_base64)
+    const [data_base64, data_signature]= token.split(".")
 
 
     const data_encoded = Buffer.from(data_base64, "base64")

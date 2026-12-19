@@ -42,6 +42,32 @@ async function startServer() {
                     return
                 }
 
+                // Get player by username
+                if (request.method === "GET" && request.url === "/api/get_player") {
+                    const token = request.headers.token
+                    
+                    username = verifyToken(token)
+
+                    const result = await API.getPlayerByUsername(username)
+
+                    if (result === null) {
+                        response.writeHead(200)
+                        response.end(JSON.stringify({
+                            status: "Invalid Credentials",
+                        }))
+                        
+                        return
+                    }
+                
+                    response.writeHead(200)
+                    response.end(JSON.stringify({
+                        status: "OK",
+                        player: result
+                    }))
+            
+                    return
+                }
+
                 // Create a new player
                 if (request.method === "POST" && request.url === "/api/create_player") {
                     let data = ''
@@ -77,12 +103,7 @@ async function startServer() {
                     })
                     request.on('end', async () => {
                         const json = JSON.parse(data)
-
-                        console.log(json)
-
                         username = verifyToken(json.token)
-                        console.log(username)
-
 
                         const result = await API.setPlayerQuestions(username, json.gameQuestions)
 
@@ -99,6 +120,36 @@ async function startServer() {
                         response.end(JSON.stringify({
                             status: "OK",
                             firstQuestion: result
+                        }))
+                    })
+                    return
+                }
+
+
+                // Update the Player's progress and score
+                if (request.method === "POST" && request.url === "/api/player_progress") {
+                    let data = ''
+                    request.on('data', chunk => {
+                        data += chunk.toString()
+                    })
+                    request.on('end', async () => {
+                        const json = JSON.parse(data)
+                        username = verifyToken(json.token)
+
+                        const result = await API.setPlayerProgress(username, json.current_question, json.current_score)
+
+                        if (result === null) {
+                            response.writeHead(200)
+                            response.end(JSON.stringify({
+                                status: "Something went wrong",
+                            }))
+                            
+                            return
+                        }
+                    
+                        response.writeHead(200)
+                        response.end(JSON.stringify({
+                            status: "OK",
                         }))
                     })
                     return

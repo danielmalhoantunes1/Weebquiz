@@ -8,9 +8,18 @@ function createAPI(db) {
         return await questions.find({}).toArray();
     }
 
+
     async function getQuestionById(id) {
         return await questions.findOne({ id: Number(id) });
     }
+
+
+    async function getPlayerByUsername(username) {
+        return await players.findOne({
+            username: username.username
+        });
+    }
+
 
     async function createPlayer(username, password) {
         const existing = await players.findOne({
@@ -44,19 +53,34 @@ function createAPI(db) {
         });
     }
 
+
     async function setPlayerQuestions(username, gameQuestions) {
-        const existing = await players.findOne({
-            username: username
-        });
+
+        const existing = await players.findOne({username: username.username});
 
         if (!existing) {
             return null;
         }
 
-        const update = await players.insertOneupdateOne({ username: username }, { $set: { gameQuestions: gameQuestions} });
+        const update = await players.updateOne({ username: username.username }, { $set: { game_questions: gameQuestions} });
 
-        return gameQuestions[0];
+        return "OK";
     }
+
+
+    async function setPlayerProgress(username, current_question, current_score) {
+
+        const existing = await players.findOne({username: username.username})
+   
+        if (!existing) {
+            return null;
+        }
+
+        const update = await players.updateOne({ username: username.username }, { $set: { current_question: current_question.current_question, current_score: current_score.current_score} });
+
+        return "OK";
+    }
+
 
     async function login(username, password) {
         return await players.findOne({
@@ -65,17 +89,20 @@ function createAPI(db) {
         });
     }
 
+
     async function getAllHighscores() {
         return await highscores.find({})
             .sort({ highscore: -1 })
             .toArray();
     }
 
+
     async function getHighscoreByPlayer(userId) {
         return await highscores.findOne({
             user_id: Number(userId)
         })
     }
+
 
     async function saveHighscore(userId, score) {
         const player = await players.findOne({
@@ -132,8 +159,10 @@ function createAPI(db) {
         getQuestionById,
 
         // Players
+        getPlayerByUsername,
         createPlayer,
         setPlayerQuestions,
+        setPlayerProgress,
         login,
 
         // Highscores

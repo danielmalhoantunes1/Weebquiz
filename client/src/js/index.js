@@ -9,7 +9,8 @@ pages = {
         class: "home-page"
     },
     game: {
-        class: "game-page"
+        class: "game-page",
+        function: game_start
     },
     results: {
         class: "results-page"
@@ -28,6 +29,10 @@ function showPage(page) {
 
     document.getElementsByClassName(pages[page].class)[0].classList.remove("hidden")
     activePage = page
+
+    if(pages[activePage].function != undefined){
+        pages[activePage].function()
+    }
 }
 
 document.addEventListener("DOMContentLoaded", () => {

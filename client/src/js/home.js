@@ -17,6 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
         let tmp = difficulty_1.concat(difficulty_2, difficulty_3, difficulty_4, difficulty_5)
         let gameQuestions = []
 
+
         for (let i = 0; i < 45; i=i+9) {
             gameQuestions.push(tmp[i])
             gameQuestions.push(tmp[i+1])
@@ -24,11 +25,18 @@ document.addEventListener("DOMContentLoaded", () => {
         }   
 
 
-        var token = localStorage.getItem("token")
+        let token = localStorage.getItem("token")
 
         const response = await setPlayerQuestions(token, gameQuestions);
 
         if (response.status !== "OK") {
+            console.log("PQ")
+            return;
+        }
+
+        const response2 = await setPlayerProgress(token, 0, 0);
+
+        if (response2.status !== "OK") {
             console.log("PQ")
             return;
         }

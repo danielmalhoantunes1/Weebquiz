@@ -1,7 +1,6 @@
 
 const API_URL = "http://localhost:3000/api";
 
-// GENERAL REQUEST FUNCTION
 
 async function apiRequest(endpoint, options = {}) {
     const response = await fetch(`${API_URL}${endpoint}`, {
@@ -26,8 +25,14 @@ async function getAllQuestions() {
     return await apiRequest("/questions");
 }
 
+
 async function getQuestionById(id) {
     return await apiRequest(`/questions/${id}`);
+}
+
+
+async function getPlayerByUsername(token) {
+    return await apiRequest(`/get_player`, {headers: {token}});
 }
 
 
@@ -38,12 +43,22 @@ async function createPlayer(username, password) {
     });
 }
 
+
 async function setPlayerQuestions(token, gameQuestions) {
     return await apiRequest("/player_questions", {
         method: "POST",
         body: JSON.stringify({ token, gameQuestions })
     });
 }
+
+
+async function setPlayerProgress(token, current_question, current_score) {
+    return await apiRequest("/player_progress", {
+        method: "POST",
+        body: JSON.stringify({ token, current_question, current_score })
+    });
+}
+
 
 async function login(username, password) {
     return await apiRequest("/login", {
@@ -53,15 +68,15 @@ async function login(username, password) {
 }
 
 
-// HIGHSCORES
-
 async function getAllHighscores() {
     return await apiRequest("/highscores");
 }
 
+
 async function getHighscoreByPlayer(userId) {
     return await apiRequest(`/highscores/player/${userId}`);
 }
+
 
 async function saveHighscore(userId, score) {
     return await apiRequest("/create_highscore", {
