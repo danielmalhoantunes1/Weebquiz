@@ -29,16 +29,32 @@ async function startServer() {
                     const questions = await API.getAllQuestions
 
                     response.writeHead(200)
-                    response.end(JSON.stringify(questions))
+                    response.end(JSON.stringify({
+                        status: "OK",
+                        questions: questions
+                    }))
                     return
                 }
 
                 // Get questions by Id
-                if (request.method === "GET" && request.url === "/api/questions/${id}") {
-                    const question = await API.getQuestionById(id)
+                if (request.method === "GET" && request.url === "/api/get_questions") {
+                    const question = await API.getQuestionById(request.headers.id)
 
+                    console.log(question)
+
+                    if (question === null) {
+                        response.writeHead(200)
+                        response.end(JSON.stringify({
+                            status: "Invalid Question ID",
+                        }))
+                        return
+                    }
+                
                     response.writeHead(200)
-                    response.end(JSON.stringify(question))
+                    response.end(JSON.stringify({
+                        status: "OK",
+                        question: question
+                    }))
                     return
                 }
 
@@ -53,9 +69,8 @@ async function startServer() {
                     if (result === null) {
                         response.writeHead(200)
                         response.end(JSON.stringify({
-                            status: "Invalid Credentials",
+                            status: "Invalid Username",
                         }))
-                        
                         return
                     }
                 
@@ -64,7 +79,6 @@ async function startServer() {
                         status: "OK",
                         player: result
                     }))
-            
                     return
                 }
 
@@ -83,7 +97,6 @@ async function startServer() {
                             response.end(JSON.stringify({
                                 status: "Invalid Credentials",
                             }))
-                            
                             return
                         }
                     
@@ -111,8 +124,7 @@ async function startServer() {
                             response.writeHead(200)
                             response.end(JSON.stringify({
                                 status: "Something went wrong",
-                            }))
-                            
+                            })) 
                             return
                         }
                     
@@ -143,7 +155,6 @@ async function startServer() {
                             response.end(JSON.stringify({
                                 status: "Something went wrong",
                             }))
-                            
                             return
                         }
                     
@@ -171,7 +182,6 @@ async function startServer() {
                             response.end(JSON.stringify({
                                 status: "Invalid Credentials",
                             }))
-                            
                             return
                         }
 
@@ -219,7 +229,6 @@ async function startServer() {
                             response.end(JSON.stringify({
                                 status: "Invalid Credentials",
                             }))
-                            
                             return
                         }
                     

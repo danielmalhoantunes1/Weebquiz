@@ -27,7 +27,7 @@ async function getAllQuestions() {
 
 
 async function getQuestionById(id) {
-    return await apiRequest(`/questions/${id}`);
+    return await apiRequest(`/get_questions`, {headers: {id}});
 }
 
 
