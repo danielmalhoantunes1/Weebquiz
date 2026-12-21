@@ -10,8 +10,7 @@ function createAPI(db) {
 
 
     async function getQuestionById(id) {
-        console.log(id)
-        return await questions.findOne({id: id})
+        return await questions.findOne({id: parseInt(id)})
     }
 
 
@@ -75,9 +74,7 @@ function createAPI(db) {
             return null
         }
 
-        const update = await players.updateOne({ username: username.username }, { $set: { current_question: current_question, current_score: current_score} })
-
-
+        const update = await players.updateOne({ username: username.username }, { $set: { current_question: parseInt(current_question), current_score: parseInt(current_score)} })
         return "OK"
     }
 

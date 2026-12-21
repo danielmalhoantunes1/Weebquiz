@@ -13,10 +13,12 @@ pages = {
         function: game_start
     },
     results: {
-        class: "results-page"
+        class: "results-page",
+        function: show_results
     },
     highscores: {
-        class: "highscores-page"
+        class: "highscores-page",
+        function: loadHighscores
     }
 }
 

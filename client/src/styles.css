@@ -182,7 +182,7 @@ body {
 
 /* Rules section */
 
-.rules-section {
+.rules-section{
     width: 100%;
     margin-top: 65px;
 
@@ -248,8 +248,8 @@ body {
 
 /* Start game button */
 
-#startGame, #viewHighscores {
-    width: 303px;
+#startGame, #continueGame, #viewHighscores {
+    width: 400px;
     height: 83px;
 
     margin-top: 44px;
@@ -274,12 +274,12 @@ body {
     transition: filter 0.2s ease, transform 0.2s ease;
 }
 
-#startGame:hover, #viewHighscores:hover {
+#startGame:hover, #continueGame:hover, #viewHighscores:hover {
     filter: brightness(1.08);
     transform: scale(1.03);
 }
 
-#startGame:active, #viewHighscores:active {
+#startGame:active, #continueGame:active, #viewHighscores:active {
     transform: scale(0.98);
 }
 
@@ -526,7 +526,7 @@ body {
 @media (max-width: 600px) {
 
     .game-header {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr
     }
 
     .game-header .logo {
@@ -623,10 +623,17 @@ body {
     margin-top: 20px;
 
     height: 190px;
+    width: 15%;
 
     display: flex;
     align-items: center;
     justify-content: center;
+
+    background: black;
+
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #7fff00;
 }
 
 .final-rank span {
@@ -641,6 +648,7 @@ body {
 }
 
 
+
 /* RESTART BUTTON */
 
 .restart-results-button {
@@ -648,10 +656,15 @@ body {
 
     padding: 17px 32px;
 
-    border: none;
-    border-radius: 35px;
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #ff8000;
 
-    background: #ff2929;
+    background: linear-gradient(
+        105deg,
+        black 0%,
+        red 100%
+    );
     color: white;
 
     font-size: 25px;

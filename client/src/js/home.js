@@ -15,40 +15,33 @@ document.addEventListener("DOMContentLoaded", () => {
         let difficulty_5 = shuffle([37, 38, 39, 40, 41, 42, 43, 44, 45])
 
         let tmp = difficulty_1.concat(difficulty_2, difficulty_3, difficulty_4, difficulty_5)
-        let gameQuestions = []
+        let game_questions = []
 
 
         for (let i = 0; i < 45; i=i+9) {
-            gameQuestions.push(tmp[i])
-            gameQuestions.push(tmp[i+1])
-            gameQuestions.push(tmp[i+2])
+            game_questions.push(tmp[i])
+            game_questions.push(tmp[i+1])
+            game_questions.push(tmp[i+2])
         }   
 
-        localStorage.setItem("gameQuestions", gameQuestions)
-        localStorage.setItem("currentQuestion", 0)
+        let json_questions = JSON.stringify(game_questions)
+        localStorage.setItem("game_questions", json_questions)
+        localStorage.setItem("current_question", parseInt(0))
         let token = localStorage.getItem("token")
 
-        const response = await setPlayerQuestions(token, gameQuestions)
-
-        if (response.status !== "OK") {
-            console.log("PQ")
-            return
-        }
-
-        const response2 = await setPlayerProgress(token, 0, 0)
-
-        if (response2.status !== "OK") {
-            console.log("PQ")
-            return
-        }
+        await setPlayerQuestions(token, game_questions)
+        await setPlayerProgress(token, 0, 0)
 
         showPage("game")
 
     })
 
+    document.getElementById("continueGame").addEventListener("click", async (event)  => {
+        showPage("game")
+    })
+
     document.getElementById("viewHighscores").addEventListener("click", () => {
         showPage("highscores")
-        loadHighscores()
     })
 
 })

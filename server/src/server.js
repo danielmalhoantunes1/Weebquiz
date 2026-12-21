@@ -1,5 +1,7 @@
 
 const http = require("node:http")
+let fs = require('node:fs')
+
 const { connectToDatabase } = require("./database")
 const { createAPI } = require("./api")
 const { createToken, verifyToken } = require("./crypto")
@@ -39,8 +41,6 @@ async function startServer() {
                 // Get questions by Id
                 if (request.method === "GET" && request.url === "/api/get_questions") {
                     const question = await API.getQuestionById(request.headers.id)
-
-                    console.log(question)
 
                     if (question === null) {
                         response.writeHead(200)
@@ -239,6 +239,29 @@ async function startServer() {
                     })
                     return
                 }
+
+
+                // Get image by question ID
+                if (request.method === "GET" && request.url === "/api/image") {
+                    let file = await fs.promises.readFile(request.headers.filetoopen)
+
+                    if (file === null) {
+                        response.writeHead(200)
+                        response.end(JSON.stringify({
+                            status: "Invalid Image ID",
+                        }))
+                        return
+                    }
+                
+                    response.writeHead(200, {'Content-Type': 'image/webp'})
+                    response.end(JSON.stringify({
+                        status: "OK",
+                        image: file.toString('base64')
+                    }))
+
+                    return
+                }
+
 
                 // Route not found
                 response.writeHead(404)

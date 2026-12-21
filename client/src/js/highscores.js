@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 
-// Load highscores from database
+
 async function loadHighscores() {
 
     const highscoresList = document.getElementById("highscoresList");

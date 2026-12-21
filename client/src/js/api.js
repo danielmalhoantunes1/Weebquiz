@@ -84,3 +84,8 @@ async function saveHighscore(userId, score) {
         body: JSON.stringify({ userId, score })
     });
 }
+
+
+async function getImage(filetoopen) {
+    return await apiRequest(`/image`, {headers: {filetoopen}});
+}

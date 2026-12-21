@@ -123,13 +123,20 @@
                 <li>Every 3 questions, the difficulty will increase;</li>
 
                 <li>After answering the 15 questions, you will be graded based on the number of correct questions you answered.</li>
+
+                <li>If you click on the "Continue Game", you can continue a previously started game where you left off.</li>
             </ul>
 
         </section>
 
         <h2 class="good-luck">GOOD LUCK !!!</h2>
 
-        <button id="startGame">Start Game</button>
+        <section class="newgame-continue">
+            <button id="startGame">New Game</button>
+            <button id="continueGame">Continue Game</button>
+        </section>
+
+        
         
         <button id="viewHighscores">Highscores</button>
 
@@ -145,7 +152,7 @@
             <h1 class="logo">ANIMEQUIZ</h1>
 
             <button id="restartGame" class="restart-button">
-                Restart Game
+                Quit Game
             </button>
 
         </header>
@@ -157,23 +164,20 @@
             </div>
 
             <div class="question-image-container">
-                <img
-                    id="questionImage"
-                    alt="Question character"
-                >
+                <img id="questionImage" type="image/webp">
             </div>
 
             <div class="answer-options">
 
-                <button class="answer-button" data-option="0">
+                <button class="answer-button" id= "Button0">
                     Option 1
                 </button>
 
-                <button class="answer-button" data-option="1">
+                <button class="answer-button" id= "Button1">
                     Option 2
                 </button>
 
-                <button class="answer-button" data-option="2">
+                <button class="answer-button" id= "Button2">
                     Option 3
                 </button>
 
@@ -183,33 +187,27 @@
 
     </main>
 
+
     <main id="resultsPage" class="results-page hidden">
 
-        <!-- Application title -->
         <h1 class="logo">ANIMEQUIZ</h1>
 
-        <!-- Game over title -->
         <h2 class="game-over-title">
             GAME<br>
             OVER
         </h2>
 
-        <!-- Final score -->
         <p class="correct-answers">
             Correct Answers: <span id="correctAnswers">9</span>
         </p>
 
-        <!-- Final rank -->
         <h2 class="final-rank-title">Final Rank:</h2>
 
         <div class="final-rank">
             <span id="finalRank">B</span>
         </div>
 
-        <!-- Restart game button -->
-        <button id="restartResults" class="restart-results-button">
-            Restart Game
-        </button>
+        <button id="restartResults" class="restart-results-button"> Restart Game </button>
 
     </main>
 
