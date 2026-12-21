@@ -406,7 +406,7 @@ body {
 
 .question-box {
     width: 100%;
-    min-height: 133px;
+    height: 133px;
 
     display: flex;
     justify-content: center;
