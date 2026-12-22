@@ -37,11 +37,18 @@ document.addEventListener("DOMContentLoaded", () => {
     })
 
     document.getElementById("continueGame").addEventListener("click", async (event)  => {
-        showPage("game")
+        if ("current_question" in localStorage) {
+            showPage("game")
+        } 
     })
 
     document.getElementById("viewHighscores").addEventListener("click", () => {
         showPage("highscores")
+    })
+
+    document.getElementById("logout").addEventListener("click", () => {
+        localStorage.clear();
+        showPage("login")
     })
 
 })

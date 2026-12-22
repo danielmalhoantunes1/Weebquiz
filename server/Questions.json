@@ -147,8 +147,8 @@
     "id": 13,
     "question": "Who taught Naruto Uzumaki the Rasengan?",
     "options": [
-      "Jiraiya",
       "Kakashi Hatake",
+      "Jiraiya",
       "Minato Namikaze"
     ],
     "correct_answer": "Jiraiya",
@@ -219,8 +219,8 @@
     "id": 19,
     "question": "What is the name of the gang of thieves led by Chrollo Lucilfer in Hunter x Hunter?",
     "options": [
-      "Phantom Troupe",
       "Zoldyck Family",
+      "Phantom Troupe",
       "Zodiacs"
     ],
     "correct_answer": "Phantom Troupe",
@@ -255,8 +255,8 @@
     "id": 22,
     "question": "Which of Upper Rank Three demon kills Kyojuro Rengoku in Demon Slayer?",
     "options": [
-      "Akaza",
       "Doma",
+      "Akaza",
       "Gyutaro"
     ],
     "correct_answer": "Akaza",
@@ -315,8 +315,8 @@
     "id": 27,
     "question": "Who did the ending theme for the first season of Kaiju no. 8?",
     "options": [
-      "OneRepublic",
       "Imagine Dragons",
+      "OneRepublic",
       "Maroon 5"
     ],
     "correct_answer": "OneRepublic",
@@ -411,9 +411,9 @@
     "id": 35,
     "question": "Who is the secret identity of John Titor in Steins;Gate?",
     "options": [
-      "Suzuha Amane",
+      "Moeka Kiryu",
       "Kurisu Makise",
-      "Moeka Kiryu"
+      "Suzuha Amane"
     ],
     "correct_answer": "Suzuha Amane",
     "difficulty": 4,
@@ -447,8 +447,8 @@
     "id": 38,
     "question": "In Gurren Lagann, who is the Spiral King who ruled humanity from Teppelin before Simon defeated him?",
     "options": [
-      "Lordgenome",
       "Antispiral",
+      "Lordgenome",
       "Cytomander"
     ],
     "correct_answer": "Lordgenome",

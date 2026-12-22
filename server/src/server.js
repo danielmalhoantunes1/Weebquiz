@@ -16,28 +16,6 @@ async function startServer() {
             response.setHeader("Content-Type", "application/json")
 
             try {
-                // Health check
-                if (request.method === "GET" && request.url === "/api/health") {
-                    response.writeHead(200)
-                    response.end(JSON.stringify({
-                        status: "OK",
-                        database: "weebquiz"
-                    }))
-                    return
-                }
-                
-                // Get all questions
-                if (request.method === "GET" && request.url === "/api/questions") {
-                    const questions = await API.getAllQuestions
-
-                    response.writeHead(200)
-                    response.end(JSON.stringify({
-                        status: "OK",
-                        questions: questions
-                    }))
-                    return
-                }
-
                 // Get questions by Id
                 if (request.method === "GET" && request.url === "/api/get_questions") {
                     const question = await API.getQuestionById(request.headers.id)

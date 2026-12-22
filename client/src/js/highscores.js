@@ -18,10 +18,8 @@ async function loadHighscores() {
 
         const highscores = await getAllHighscores();
 
-        // Sort highscores from highest to lowest
         highscores.sort((a, b) => b.highscore - a.highscore);
 
-        // Clear previous entries
         highscoresList.innerHTML = "";
 
         if (highscores.length === 0) {

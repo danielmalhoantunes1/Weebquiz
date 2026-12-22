@@ -4,11 +4,6 @@ function createAPI(db) {
     const players = db.collection("Players")
     const highscores = db.collection("Highscores")
 
-    async function getAllQuestions() {
-        return await questions.find({}).toArray()
-    }
-
-
     async function getQuestionById(id) {
         return await questions.findOne({id: parseInt(id)})
     }
@@ -89,7 +84,7 @@ function createAPI(db) {
 
     async function getAllHighscores() {
         return await highscores.find({})
-            .sort({ highscore: -1 })
+            .sort({ highscore: -1 }).limit(10)
             .toArray()
     }
 
@@ -152,7 +147,6 @@ function createAPI(db) {
 
     return {
         // Questions
-        getAllQuestions,
         getQuestionById,
 
         // Players

@@ -26,6 +26,8 @@ document.addEventListener("DOMContentLoaded", () => {
         localStorage.setItem("token", response.token)
         showPage("home")
 
+        loginForm.reset();
+
     })
 
 })

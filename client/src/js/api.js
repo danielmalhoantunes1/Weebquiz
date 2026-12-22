@@ -20,12 +20,6 @@ async function apiRequest(endpoint, options = {}) {
     return data;
 }
 
-
-async function getAllQuestions() {
-    return await apiRequest("/questions");
-}
-
-
 async function getQuestionById(id) {
     return await apiRequest(`/get_questions`, {headers: {id}});
 }

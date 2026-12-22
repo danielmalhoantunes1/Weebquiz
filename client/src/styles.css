@@ -148,8 +148,9 @@ body {
     transition: filter 0.2s ease;
 }
 
-#loginForm button:hover, #registerForm button:hover, #backToLogin:hover {
+#loginForm button:hover, #registerForm button:hover, #backToLogin:hover, #startGame:hover, #continueGame:hover, #viewHighscores:hover, #logout:hover {
     filter: brightness(1.08);
+    transform: scale(1.03);
 }
 
 #loginError, #registerError{
@@ -274,12 +275,13 @@ body {
     transition: filter 0.2s ease, transform 0.2s ease;
 }
 
-#startGame:hover, #continueGame:hover, #viewHighscores:hover {
-    filter: brightness(1.08);
-    transform: scale(1.03);
+
+.logout-button {
+    margin-top: 44px;
 }
 
-#startGame:active, #continueGame:active, #viewHighscores:active {
+
+#startGame:active, #continueGame:active, #viewHighscores:active, #logout:active {
     transform: scale(0.98);
 }
 
@@ -366,7 +368,7 @@ body {
     font-size: 34px;
 }
 
-.restart-button {
+.restart-button, .logout-button {
     justify-self: end;
     padding: 12px 22px;
     border: none;
