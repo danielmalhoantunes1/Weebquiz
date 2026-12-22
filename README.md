@@ -4,7 +4,7 @@
 
 ***
 # The Concept
-This game consists on a quiz of 15 anime-related questions, where each 3 questions answered, their difficulty will increase, up to 5 difficulties in total. The questions are chosen randomly from a collection of 45 questions (9 per difficulty). At the end of the game, players willm recive a rank based on the number of questions answered correctly. This game also offers authentication deatures, that allow users to continue a previously started game and submit their highscores to a leaderborad.
+This game consists on a quiz of 15 anime-related questions, where each 3 questions answered, their difficulty will increase, up to 5 difficulties in total. The questions are chosen randomly from a collection of 45 questions (9 per difficulty). At the end of the game, players will receive a rank based on the number of questions answered correctly. This game also offers authentication features, that allow users to continue a previously started game and submit their highscores to a leaderborad.
 
 # GitHub Repository Link
 <b>https://github.com/danielmalhoantunes1/Weebquiz </b>
@@ -38,7 +38,7 @@ Alternatively, the users can use the respective buttons to either go to the Lead
 ## The Quiz
 ![results page](./server/media/README-images/game.png)
 
-When playing the game, as mentioned before, the players will be shown a set of 15 randomly selected questions, which increase in difficulty every 3 questions answered. Every question has an image associated and 3 possible answers. The players must then choose the answer they think it is right for each question, advancing to the next question until all 15 are answred, in which the player is redirected to the Results Page, described further below.
+When playing the game, as mentioned before, the players will be shown a set of 15 randomly selected questions, which increase in difficulty every 3 questions answered. Every question has an image associated and 3 possible answers. The players must then choose the answer they think it is right for each question, advancing to the next question until all 15 are answered, in which the player is redirected to the Results Page, described further below.
 
 If at any moment, the player wants to quit the game, they can do so by clicking the respective button, which will take them back to the Home Page.
 
@@ -82,7 +82,7 @@ As mentioned before, highscores are stored in a collection in the database, that
 
 # Running Instructions
 ## On a regular device
-To run the game on a regular device, the user must first have a container running MongoDB. To do such, one can use the following command on a terminal, with Docker Desktop running:
+To run the game on a regular device, the user must first have a container running MongoDB. To do so, one can use the following command on a terminal, with Docker Desktop running:
 
     docker run --rm -p 27017:27017 -v mongo:/data/db --name mongo mongo
 
@@ -110,7 +110,7 @@ The endpoints we created on the APIs used on our project are as follows:
 6. <b>login(username, password):</b> simply returns a player based on the given username and password. Used during the login;
 7. <b>get10Highscores():</b> returns the top 10 highest highscores from the Highscores collection in the database;
 8. <b>getHighscoreByPlayer(userId):</b> gets a specific player's highscore, based on their Id;
-9. <b>saveHighscore(userId, score)</b> uses the previous endpoint to check for a player's highscore and, if it is smaller tahn the newly obtained score, the latter becomes the player's new highscore;
+9. <b>saveHighscore(userId, score)</b> uses the previous endpoint to check for a player's highscore and, if it is smaller than the newly obtained score, the latter becomes the player's new highscore;
 10. <b>getImage(filetoopen):</b> used to obtain a question's respective image from the server.
 
 
@@ -121,13 +121,14 @@ The endpoints we created on the APIs used on our project are as follows:
 - Initial version of <i>"styles.css"</i>, <i>"server.js"</i> and both verions of <i>"api.js"</i>;
 - Creation of a script, <i>"init-db"</i>, used to populate the database with the questions for the quiz and dummy data for the players and highscore;
 - Endpoints and functions for the functioning of the Login Page (<i>"login.js"</i>), Register Page (<i>"register.js"</i>) and Highscores Page (<i>"highscores.js"</i>).
+- README review and corrections.
 
 ## Rodrigo Coelho
 - Database files creation (<i>"Questions.json"</i>, <i>"Players.json"</i>, <i>"Highscores.json"</i>)
 - Image selection for the questions (in the media folder on the server side);
 - Cryptographic operations file <i>"crypto.js"</i>, used for the player's session token.
 - Revamp of the game's visual identity, by reworking a lot of <i>"index.html"</i> and <i>"styles.css"</i>;
-- Almost complete rework of both <i>"server.js"</i> and both verions of <i>"api.js"</i>, to make them to the required features of the project;
-- Endpoints and functions for the functioning of the Home Page (<i>"home.js"</i>), Game Page (<i>"game.js"</i>) and Results Page (<i>"results.js"</i>), as well as the file <i>"index.js"</i>, used to allow for the changing what is shown in the page and maintain it's single-page nature;
+- Almost complete rework of both <i>"server.js"</i> and both verions of <i>"api.js"</i>, to make them do the required features of the project;
+- Endpoints and functions for the functioning of the Home Page (<i>"home.js"</i>), Game Page (<i>"game.js"</i>) and Results Page (<i>"results.js"</i>), as well as the file <i>"index.js"</i>, used to allow the changing of what is shown in the page and maintain it's single-page nature;
 - Setup of the code function on DEI's VM, and by extension, creation of both <i>"renderer.js"</i> and <i>"start.bat"</i>;
 - This README md file.
