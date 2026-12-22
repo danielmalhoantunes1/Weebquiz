@@ -277,7 +277,9 @@ body {
 
 
 .logout-button {
-    margin-top: 44px;
+    position: absolute;
+    top: 25px;
+    right: 2.2%;
 }
 
 
