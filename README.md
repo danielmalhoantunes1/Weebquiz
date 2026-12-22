@@ -9,8 +9,8 @@ This game consists on a quiz of 15 anime-related questions, where each 3 questio
 # GitHub Repository Link
 <b>https://github.com/danielmalhoantunes1/Weebquiz </b>
 
-# GitHub Repository Link
-<b>https://github.com/danielmalhoantunes1/Weebquiz </b>
+# Link to the live Node server hosted on DEI's server
+<b>web-dev-grupo02.dei.uc.pt:3000</b>
 
 
 # Project Decription
@@ -98,6 +98,21 @@ To run the client side and connect it to server running on the VM, the user must
 If that does not work, which will probably be the case when running the client side on a device running Windows, the user can alternativelly input:
 
     .\start.bat
+
+# API
+The endpoints we created on the APIs used on our project are as follows:
+
+1. <b>getQuestionById(id):</b> returns a question from the Questions collection in the database, based on the given Id (a number between 1 and 45);
+2. <b>getPlayerByUsername(username):</b> returns a user from the Players collection in the database, based on the given username;
+3. <b>createPlayer(username, password):</b> used on the Register Page to add a new player to the database;
+4. <b>setPlayerQuestions(username, gameQuestions):</b> used everytime a player starts a new game to give them their array of 15 randomly selected questions, which will be used to play the game;
+5. <b>setPlayerProgress(username, current_question, current_score):</b> used when a player starts a new game and everytime they answer one of the questions of the quiz, in order to set their current score and current question index on their respective field in the database;
+6. <b>login(username, password):</b> simply returns a player based on the given username and password. Used during the login;
+7. <b>get10Highscores():</b> returns the top 10 highest highscores from the Highscores collection in the database;
+8. <b>getHighscoreByPlayer(userId):</b> gets a specific player's highscore, based on their Id;
+9. <b>saveHighscore(userId, score)</b> uses the previous endpoint to check for a player's highscore and, if it is smaller tahn the newly obtained score, the latter becomes the player's new highscore;
+10. <b>getImage(filetoopen):</b> used to obtain a question's respective image from the server.
+
 
 # Work Distribution
 
