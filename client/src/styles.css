@@ -148,7 +148,7 @@ body {
     transition: filter 0.2s ease;
 }
 
-#loginForm button:hover, #registerForm button:hover, #backToLogin:hover, #startGame:hover, #continueGame:hover, #viewHighscores:hover, #logout:hover {
+#loginForm button:hover, #registerForm button:hover, #backToLogin:hover, #startGame:hover, #continueGame:hover, #viewHighscores:hover, #logout:hover, #restartGame:hover {
     filter: brightness(1.08);
     transform: scale(1.03);
 }
@@ -281,7 +281,7 @@ body {
 }
 
 
-#startGame:active, #continueGame:active, #viewHighscores:active, #logout:active {
+#startGame:active, #continueGame:active, #viewHighscores:active, #logout:active, #restartGame:active {
     transform: scale(0.98);
 }
 
