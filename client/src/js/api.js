@@ -1,9 +1,7 @@
-
-const API_URL = "http://localhost:3000/api";
-
-
 async function apiRequest(endpoint, options = {}) {
-    const response = await fetch(`${API_URL}${endpoint}`, {
+    const domain = await electron.getDomain()
+
+    const response = await fetch(`http://${domain}/api${endpoint}`, {
         ...options,
         headers: {
             "Content-Type": "application/json",

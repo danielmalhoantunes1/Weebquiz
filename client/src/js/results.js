@@ -44,7 +44,6 @@ async function show_results() {
     final_rank.style.color = rank_colours(letter_rank)
 
     await saveHighscore(current_player.player.id, current_player.player.current_score)
-    console.log("Yipeeeeeeeeeee")
 }
 
 document.addEventListener("DOMContentLoaded", () => {

@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "debug": "pnpm electron index.js"
+    "debug": "pnpm electron index.js",
+    "start": "DOMAIN=web-dev-grupo02.dei.uc.pt:3000 pnpm electron index.js"
   },
   "keywords": [],
   "author": "",

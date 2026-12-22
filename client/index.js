@@ -1,6 +1,6 @@
-
-const { app, BrowserWindow } = require('electron');
-const path = require('path');
+const { app, BrowserWindow, ipcMain } = require('electron')
+const path = require('path')
+const domain = process.env.DOMAIN || "localhost:3000"
 
 function createWindow() {
 
@@ -16,19 +16,23 @@ function createWindow() {
 
         webPreferences: {
             contextIsolation: true,
-            nodeIntegration: false
+            nodeIntegration: false,
+            preload: path.join(__dirname, 'renderer.js')
         }
     });
 
-    // Load the login page
     mainWindow.loadFile(
         path.join(__dirname, 'src', 'index.html')
     );
     //CONSEGUIR VER A CONSOLA NO ELECTRON mainWindow.webContents.openDevTools();
 }
 
-// Create application window
+
 app.whenReady().then(() => {
+
+    ipcMain.handle("get-domain", () => {
+        return domain
+    })
 
     createWindow();
 
@@ -40,7 +44,7 @@ app.whenReady().then(() => {
 
 });
 
-// Close application when all windows are closed
+
 app.on('window-all-closed', () => {
 
     if (process.platform !== 'darwin') {
