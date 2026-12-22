@@ -82,7 +82,7 @@ function createAPI(db) {
     }
 
 
-    async function getAllHighscores() {
+    async function get10Highscores() {
         return await highscores.find({})
             .sort({ highscore: -1 }).limit(10)
             .toArray()
@@ -157,7 +157,7 @@ function createAPI(db) {
         login,
 
         // Highscores
-        getAllHighscores,
+        get10Highscores,
         getHighscoreByPlayer,
         saveHighscore
     }

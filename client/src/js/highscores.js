@@ -16,7 +16,7 @@ async function loadHighscores() {
 
     try {
 
-        const highscores = await getAllHighscores();
+        const highscores = await get10Highscores();
 
         highscores.sort((a, b) => b.highscore - a.highscore);
 

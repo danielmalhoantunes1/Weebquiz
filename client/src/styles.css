@@ -449,6 +449,10 @@ body {
 }
 
 .question-image-container img {
+    border-radius: 50px;
+    border-style: solid;
+    border-color: white;
+
     max-height: 100%;
     max-width: 100%;
     object-fit: contain;

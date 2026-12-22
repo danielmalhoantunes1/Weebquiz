@@ -176,7 +176,7 @@ async function startServer() {
 
                 // Get all highscores
                 if (request.method === "GET" && request.url === "/api/highscores") {
-                    const highscores = await API.getAllHighscores()
+                    const highscores = await API.get10Highscores()
 
                     response.writeHead(200)
                     response.end(JSON.stringify(highscores))

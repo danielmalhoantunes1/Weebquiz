@@ -17,17 +17,17 @@ async function initializeDatabase() {
         await db.createCollection("Questions")
         await db.createCollection("Highscores")
 
-        const questionsPath = path.join(__dirname, "Questions.json")
+        const questionsPath = path.join(__dirname, "../Questions.json")
         const questions = JSON.parse(
             fs.readFileSync(questionsPath, "utf8")
         )
 
-        const playersPath = path.join(__dirname, "Players.json")
+        const playersPath = path.join(__dirname, "../Players.json")
         const players = JSON.parse(
             fs.readFileSync(playersPath, "utf8")
         )
 
-        const highscoresPath = path.join(__dirname, "Highscores.json")
+        const highscoresPath = path.join(__dirname, "../Highscores.json")
         const highscores = JSON.parse(
             fs.readFileSync(highscoresPath, "utf8")
         )

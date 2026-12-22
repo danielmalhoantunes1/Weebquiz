@@ -62,7 +62,7 @@ async function login(username, password) {
 }
 
 
-async function getAllHighscores() {
+async function get10Highscores() {
     return await apiRequest("/highscores");
 }
 
